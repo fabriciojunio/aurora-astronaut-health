@@ -2,7 +2,7 @@ name: Segurança
 
 on:
   push:
-    branches: [main]
+    branches: ["produção", "homologação"]
   pull_request:
   schedule:
     - cron: "0 6 * * 1"

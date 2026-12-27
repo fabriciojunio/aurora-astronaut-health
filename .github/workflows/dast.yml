@@ -9,7 +9,7 @@ on:
   schedule:
     - cron: "0 7 * * 1"
   push:
-    branches: ["main"]
+    branches: ["produção"]
   workflow_dispatch:
 
 permissions:
